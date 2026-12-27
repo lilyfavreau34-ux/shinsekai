@@ -5,53 +5,136 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SHINSEKAI — Portail Shinobi</title>
-<style>
-*{box-sizing:border-box}
-body{
- margin:0;
- background:#090d1b;
- color:#edf0ff;
- font-family:Arial,sans-serif;
+
+* {
+  box-sizing: border-box;
 }
-header{
- padding:22px 7%;
- background:#11182d;
- border-bottom:1px solid #343d69;
- display:flex;
- justify-content:space-between;
- align-items:center;
+
+body {
+  margin: 0;
+  background: #171629;
+  color: #fff5f8;
+  font-family: Georgia, serif;
 }
-.logo{font-size:27px;font-weight:bold;letter-spacing:4px;color:#c4caff}
-nav a{color:#bdc7ed;text-decoration:none;margin-left:20px}
-.hero{
- min-height:390px;
- padding:90px 8%;
- background:linear-gradient(90deg,#090d1b,#101b38dd),url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1400');
- background-size:cover;background-position:center;
+
+header {
+  padding: 22px 7%;
+  background: rgba(25, 22, 43, 0.97);
+  border-bottom: 1px solid #bd91b8;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
-.hero h1{font-size:48px;letter-spacing:5px;margin-bottom:12px}
-.hero p{color:#b6c1e6;max-width:550px;line-height:1.7}
-.btn{
- display:inline-block;padding:13px 22px;
- margin-top:18px;border-radius:8px;
- background:#777fca;color:white;text-decoration:none;
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  color: #f5c5df;
 }
-main{padding:35px 7%}
-h2{color:#c3caff}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.card{
- background:#151d35;border:1px solid #303b65;
- border-radius:13px;padding:24px;
+
+nav a {
+  color: #f4dce9;
+  text-decoration: none;
+  margin-left: 20px;
 }
-.card h3{color:#c4caff}
-.card p{color:#aab5d7;line-height:1.5}
-footer{text-align:center;padding:35px;color:#8490b7}
-@media(max-width:600px){
- header{flex-direction:column;gap:15px}
- nav a{margin:0 6px;font-size:13px}
- .hero h1{font-size:34px}
+
+nav a:hover {
+  color: #d7a6df;
 }
-</style>
+
+.hero {
+  min-height: 430px;
+  padding: 100px 8%;
+  background:
+    linear-gradient(90deg, #171629dd, #17162966),
+    url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1400');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  font-size: 45px;
+  letter-spacing: 5px;
+  color: #ffe2ef;
+}
+
+.hero p {
+  color: #f5d6e8;
+  max-width: 550px;
+  line-height: 1.8;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 24px;
+  margin-top: 18px;
+  border-radius: 25px;
+  background: #bd91b8;
+  color: #251b32;
+  text-decoration: none;
+}
+
+main {
+  padding: 40px 7%;
+}
+
+h2 {
+  color: #f5c5df;
+  letter-spacing: 2px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #242039;
+  border: 1px solid #795d83;
+  border-radius: 16px;
+  padding: 25px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #efb8d5;
+}
+
+.card h3 {
+  color: #f5c5df;
+}
+
+.card p {
+  color: #d7c6db;
+  line-height: 1.7;
+}
+
+footer {
+  text-align: center;
+  padding: 35px;
+  color: #d7a6df;
+  border-top: 1px solid #493750;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 6px;
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
+
 </head>
 <body>
 <header>
