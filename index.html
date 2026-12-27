@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHINSEKAI — Portail Shinobi</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#090d1b;
+ color:#edf0ff;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:22px 7%;
+ background:#11182d;
+ border-bottom:1px solid #343d69;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+.logo{font-size:27px;font-weight:bold;letter-spacing:4px;color:#c4caff}
+nav a{color:#bdc7ed;text-decoration:none;margin-left:20px}
+.hero{
+ min-height:390px;
+ padding:90px 8%;
+ background:linear-gradient(90deg,#090d1b,#101b38dd),url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1400');
+ background-size:cover;background-position:center;
+}
+.hero h1{font-size:48px;letter-spacing:5px;margin-bottom:12px}
+.hero p{color:#b6c1e6;max-width:550px;line-height:1.7}
+.btn{
+ display:inline-block;padding:13px 22px;
+ margin-top:18px;border-radius:8px;
+ background:#777fca;color:white;text-decoration:none;
+}
+main{padding:35px 7%}
+h2{color:#c3caff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{
+ background:#151d35;border:1px solid #303b65;
+ border-radius:13px;padding:24px;
+}
+.card h3{color:#c4caff}
+.card p{color:#aab5d7;line-height:1.5}
+footer{text-align:center;padding:35px;color:#8490b7}
+@media(max-width:600px){
+ header{flex-direction:column;gap:15px}
+ nav a{margin:0 6px;font-size:13px}
+ .hero h1{font-size:34px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">🌸 SHINSEKAI</div>
+ <nav>
+  <a href="#accueil">Accueil</a>
+  <a href="#espace">Espace Shinobi</a>
+  <a href="#systemes">Systèmes</a>
+ </nav>
+</header>
+<section class="hero" id="accueil">
+ <h1>LE MONDE DES SHINOBI</h1>
+ <p>Bienvenue sur le portail officiel de SHINSEKAI. Prépare ton destin, développe tes capacités et écris ton histoire dans le monde ninja.</p>
+ <a class="btn" href="#espace">Découvrir mon espace</a>
+</section>
+<main>
+ <section id="espace">
+  <h2>Mon espace Shinobi</h2>
+  <div class="grid">
+   <div class="card"><h3>📜 Personnages</h3><p>Consulte et crée tes fiches personnages.</p></div>
+   <div class="card"><h3>🥷 Statistiques</h3><p>Découvre les capacités de tes shinobi.</p></div>
+   <div class="card"><h3>🏆 Classement HRP</h3><p>Consulte le classement des membres.</p></div>
+  </div>
+ </section>
+ <section id="systemes" style="margin-top:45px">
+  <h2>Les systèmes de jeu</h2>
+  <div class="grid">
+   <div class="card"><h3>🍃 Villages</h3><p>Explore Konoha et Amé.</p></div>
+   <div class="card"><h3>⚔️ Missions</h3><p>Découvre les missions et les récompenses.</p></div>
+   <div class="card"><h3>📈 Progression</h3><p>Fais évoluer ton personnage.</p></div>
+  </div>
+ </section>
+</main>
+<footer>SHINSEKAI © 2026 — Portail RP Naruto</footer>
+</body>
+</html>
